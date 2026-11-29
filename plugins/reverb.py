@@ -1,4 +1,3 @@
-
 """
 Stereo Room / Hall Reverb Plugin (Pure NumPy FFT Convolution)
 Drop this file into ./plugins/ and click FX -> Rescan Plugins Folder.
